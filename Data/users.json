@@ -1,0 +1,46 @@
+[
+  {
+    "ChatId": 1264632915,
+    "Username": "aituk",
+    "FullName": "\u0410\u0439\u0442\u0443\u0433\u0430\u043D",
+    "PhoneNumber": "777",
+    "Age": 25,
+    "VisitCount": 1,
+    "Level": "\u0414\u0436\u0443\u043D\u0438\u043E\u0440",
+    "IsAdmin": true,
+    "CreatedAt": "2025-11-18T15:51:06.286118+00:00"
+  },
+  {
+    "ChatId": 5754959473,
+    "Username": "yama_ilf",
+    "FullName": null,
+    "PhoneNumber": null,
+    "Age": 0,
+    "VisitCount": 0,
+    "Level": "\u0414\u0436\u0443\u043D\u0438\u043E\u0440",
+    "IsAdmin": false,
+    "CreatedAt": "2025-11-18T16:27:04.7957881+00:00"
+  },
+  {
+    "ChatId": 642436901,
+    "Username": "dean_al_bashqurdi",
+    "FullName": null,
+    "PhoneNumber": null,
+    "Age": 0,
+    "VisitCount": 0,
+    "Level": "\u0414\u0436\u0443\u043D\u0438\u043E\u0440",
+    "IsAdmin": false,
+    "CreatedAt": "2025-11-18T16:39:56.9204507+00:00"
+  },
+  {
+    "ChatId": 5061984085,
+    "Username": "aspierman",
+    "FullName": null,
+    "PhoneNumber": null,
+    "Age": 0,
+    "VisitCount": 0,
+    "Level": "\u0414\u0436\u0443\u043D\u0438\u043E\u0440",
+    "IsAdmin": false,
+    "CreatedAt": "2025-11-20T13:56:09.3688842+00:00"
+  }
+]

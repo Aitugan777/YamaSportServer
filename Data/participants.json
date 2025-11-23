@@ -1,0 +1,83 @@
+[
+  {
+    "Id": 1,
+    "TrainingId": 1,
+    "ChatId": 642436901,
+    "Name": "\u0414\u0438\u043D\u0438\u0441\u043B\u0430\u043C \u0418\u0441\u043B\u0430\u043C\u043E\u0432\u0438\u0447",
+    "PhoneNumber": "\u002B 79050018653",
+    "RegisteredAt": "2025-11-18T16:39:43.8699957+00:00",
+    "IsActive": true
+  },
+  {
+    "Id": 2,
+    "TrainingId": 1,
+    "ChatId": 642436901,
+    "Name": "\u0418\u0440\u0433\u0430\u043B\u0438\u043D \u0414\u0438\u043D\u0438\u0441\u043B\u0430\u043C",
+    "PhoneNumber": "\u002B 7 9050018653",
+    "RegisteredAt": "2025-11-18T18:13:29.7333223+00:00",
+    "IsActive": true
+  },
+  {
+    "Id": 3,
+    "TrainingId": 1,
+    "ChatId": 1264632915,
+    "Name": "\u0410\u0439\u0442\u0443\u043A",
+    "PhoneNumber": "777",
+    "RegisteredAt": "2025-11-18T18:29:50.9835767+00:00",
+    "IsActive": false
+  },
+  {
+    "Id": 4,
+    "TrainingId": 1,
+    "ChatId": 642436901,
+    "Name": "\u041C\u0435\u043D\u044E",
+    "PhoneNumber": "\u041C\u0435\u043D\u044E",
+    "RegisteredAt": "2025-11-18T18:47:07.7602922+00:00",
+    "IsActive": true
+  },
+  {
+    "Id": 5,
+    "TrainingId": 1,
+    "ChatId": 5754959473,
+    "Name": "\u042F\u043C\u0430 \u0418\u043B\u044C\u0444",
+    "PhoneNumber": "89962824919",
+    "RegisteredAt": "2025-11-19T13:27:00.2770224+00:00",
+    "IsActive": true
+  },
+  {
+    "Id": 6,
+    "TrainingId": 1,
+    "ChatId": 1264632915,
+    "Name": "\u0410\u0439\u0442\u0443\u0433\u0430\u043D",
+    "PhoneNumber": "777",
+    "RegisteredAt": "2025-11-20T13:15:44.8345939+00:00",
+    "IsActive": false
+  },
+  {
+    "Id": 7,
+    "TrainingId": 2,
+    "ChatId": 1264632915,
+    "Name": "\u0410\u0439\u0442\u0443\u0433\u0430\u043D",
+    "PhoneNumber": "777",
+    "RegisteredAt": "2025-11-20T14:11:47.3936859+00:00",
+    "IsActive": true
+  },
+  {
+    "Id": 8,
+    "TrainingId": 3,
+    "ChatId": 0,
+    "Name": "NOTIFIED",
+    "PhoneNumber": "",
+    "RegisteredAt": "2025-11-20T14:20:10.1633799+00:00",
+    "IsActive": true
+  },
+  {
+    "Id": 9,
+    "TrainingId": 3,
+    "ChatId": 1264632915,
+    "Name": "\u0410\u0439\u0442\u0443\u0433\u0430\u043D",
+    "PhoneNumber": "777",
+    "RegisteredAt": "2025-11-20T14:20:18.4952007+00:00",
+    "IsActive": true
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 1,
+    "SportTypeId": 1,
+    "StartTime": "2025-11-20T19:00:00",
+    "EndTime": "2025-11-20T21:00:00",
+    "MaxParticipants": 12,
+    "CurrentParticipants": 10,
+    "Commentary": null,
+    "CreatedByAdminId": 1264632915,
+    "CreatedAt": "2025-11-18T15:58:39.4436643+00:00",
+    "IsActive": true
+  },
+  {
+    "Id": 2,
+    "SportTypeId": 1,
+    "StartTime": "2025-11-20T17:15:00",
+    "EndTime": "2025-11-20T17:17:00",
+    "MaxParticipants": 5,
+    "CurrentParticipants": 1,
+    "Commentary": null,
+    "CreatedByAdminId": 1264632915,
+    "CreatedAt": "2025-11-20T14:11:30.8235328+00:00",
+    "IsActive": true
+  },
+  {
+    "Id": 3,
+    "SportTypeId": 1,
+    "StartTime": "2025-11-20T14:21:00",
+    "EndTime": "2025-11-20T14:23:00",
+    "MaxParticipants": 4,
+    "CurrentParticipants": 1,
+    "Commentary": null,
+    "CreatedByAdminId": 1264632915,
+    "CreatedAt": "2025-11-20T14:20:07.2890749+00:00",
+    "IsActive": true
+  }
+]
